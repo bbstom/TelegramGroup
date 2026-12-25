@@ -21,7 +21,7 @@
 ## ⭐️ 常用Telegram群组/频道
 |群组/频道名称|群组/频道链接|备注|
 |:--|:--|:--|
-|Claude Pro会员|[https://t.me/TRX6888_bot](http://test.idid88.com?from=1370)|Claude Pro会员 自助充值秒到账|
+|Claude Pro会员|[https://t.me/TRX6888_bot](https://cdn.idid88.com/)|Claude Pro会员 自助充值秒到账|
 |能量租赁|[https://t.me/TRX6888_bot](https://t.me/TRX6888_bot)|1TRX租赁能量，免费USDT转账|
 |TG搜片机器人|[https://t.me/jisou](https://t.me/kuai?start=a_2S6NSFR)|可搜索视频资源，你懂得！！！|
 |每日免费节点|[https://t.me/autofreevpn](https://t.me/autofreevpn)|免费获取vpn节点|
