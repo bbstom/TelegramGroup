@@ -78,7 +78,7 @@
 |telegeam中文会员在线开通|[电梯直达](@tgberpro_bot)||
 
 ## USDT相关
-能量租赁/trx兑换/usdt代付：https://kkpays.org
+能量租赁/trx兑换/usdt代付：[能量机器人](https://t.me/myss?start=u_6bxvqK)
 
 
 
